@@ -1,0 +1,5 @@
+![variables](Screenshots/variables.png) 
+![Datatypes](Screenshots/Datatypes.png) 
+![Operators](Screenshots/Operators.png)
+![Typecasting](Screenshots/Typecasting.png)
+![InputOutput](Screenshots/Inputoutput.png)
